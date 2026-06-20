@@ -1,8 +1,4 @@
 """
-ENG1P13: Assignment 3 - Mastermind
-
-Jacklyn Liu, 400632146, McMaster University, 2025
-
 This program implements functions for the game Mastermind, including
 generating a secret colour code and scoring guesses. It reads available
 colours from a file, supports optional duplicate colours, and returns False
